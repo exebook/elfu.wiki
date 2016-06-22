@@ -1,5 +1,5 @@
 
-## Markdown plus h2 with a custom ID ##{#id1}
+## Markdown plus h2 with a custom ID ## {#id1}
 
 1
 
